@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usdpr-hipaa-audit"
+version = "0.1.0"
+description = "Append-only HIPAA-grade audit trail with immutable row hashing and 7-year retention. SQLite + Postgres."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Colin Smith", email = "colin@usdentalpatientrecovery.com"}]
+keywords = ["hipaa", "audit", "compliance", "healthcare", "dental"]
+
+[project.urls]
+Homepage = "https://usdpr.netlify.app/open-source.html"
+Repository = "https://github.com/colin330smith/usdpr-hipaa-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
